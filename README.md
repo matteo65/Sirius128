@@ -1,5 +1,5 @@
 # Sirius128 Pseudo-Random Number Generator
-Sirius128 is a ultra-fast, robust pseudo-random number generator (PRNG) designed for high-performance applications, simulations, and games. 
+Sirius128 is a fast, robust pseudo-random number generator (PRNG) designed for high-performance applications, simulations, and games. 
 
 ```C
 typedef struct {
