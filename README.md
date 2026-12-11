@@ -47,6 +47,32 @@ uint64_t sirius128(sirius128_state_t *state)
 |16|0xAAAAAAAAAAAAAAAA|0xAAAAAAAAAAAAAAAA|39 collover2_20d p = 4.87e-04 SUSPICIOUS|
 |17|0xFFFFFFFFFFFFFFFF|0xFFFFFFFFFFFFFFFF| - |
 
+## TestU01 v.1.2.3 BigCrush
+Number of session tests: **100**  
+Number of BigCrush runs: **300**  
+Nomber of TestU01 statistics: **48000**  
+Number of failures: **0**  
+Number of anomalies: **93**  
+Number of anomalies expected: **96.0**  
+
+**Report directory:** [testu01_bigcrush/](https://github.com/matteo65/Sirius128/tree/main/testu01_bigcrush)
+
+|Runs|high32|mid32|low32|**Total**|
+|----|------|-----|-----|---------|
+|With anomalies|30|21|32|**83**|
+|Without anomalies|70|79|68|**217**|
+|**Total**|**100**|**100**|**100**|**300**|
+
+### Interval p-value distribution
+|p-value Interval|Found|**Expected**|
+|----------------|-----|--------|
+|[1.0e-4, 1.0e-3)|81|**86.4**|
+|[1.0e-5, 1.0e-4)|12|**8.6**|
+|[1.0e-6, 1.0e-5)|0|**0.9**|
+|[1.0e-7, 1.0e-6)|0|**0.1**|
+|[0,      1.0e-7)|0|**0.0**|
+|**Total**       |**93**|**96.0**|
+
 ## Collision Count
 Ten independent collision-counting runs were performed using different initial seeds. Exact collision counts were measured using **ColFinder**, an open-source tool developed specifically for large-scale PRNG collision analysis.
 
