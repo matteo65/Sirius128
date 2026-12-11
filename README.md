@@ -25,7 +25,7 @@ uint64_t sirius128(sirius128_state_t *state)
 **Seeds**: x, y: all 64-bit values
 
 ## SmokeRand v.0.52 Test
-The report files are in the [test_smokerand/](https://github.com/matteo65/Sirius128/tree/main/test_smokerand) directory.
+**Report directory:** [test_smokerand/](https://github.com/matteo65/Sirius128/tree/main/test_smokerand)
 
 | #|  Seed x     |   Seed y      | Anomalies |
 |--|-------------|---------------|-----------|
