@@ -17,6 +17,36 @@ uint64_t sirius128(sirius128_state_t *state)
 }
 ```
 
+## Features
+**Non-Cryptographic**  
+**Period**: $2^{128}$  
+**State**: 128 bit  
+**Output**: 64 bit  
+**Seeds**: x, y: all 64-bit values
+
+## SmokeRand v.0.52 Test
+The report files are in the [test_smokerand/](https://github.com/matteo65/Sirius128/tree/main/test_smokerand) directory.
+
+| #|  Seed x     |   Seed y      | Anomalies |
+|--|-------------|---------------|-----------|
+|01|12570431741764677984|18109999870835681536|16 bspace4_16d p = 5.11e-04 SUSPICIOUS<br>44 gap16_count0 p = 6.29e-04 SUSPICIOUS<br>60 maxoft_4d p = 1 - 4.41e-04 SUSPICIOUS|
+|02|7722462851077995949|4713416788726569107| - |
+|03|17066430439863443658|4653036680982729739|64 mod3 p = 5.65e-04 SUSPICIOUS|
+|04|10344563869175057208|14820469007209225595| - |
+|05|6703134233170835368|851508534309279589| - |
+|06|532344095359676826|6837713571272279222| - |
+|07|6420293946248115115|14322257799765893359| - |
+|08|12085389951087524035|11041852200917887511| - |
+|09|15092987220712969229|16192669804521487928|44 gap16_count0 p = 6.49e-05 SUSPICIOUS|
+|10|4179517874969803133|4422841694060699953| - |
+|11| 0 | 0 | - |
+|12| 1 | 1 |47 hamming_ot_low1 p = 1 - 7.29e-05 SUSPICIOUS|
+|13| 2 | 2 | - |
+|14| 4 | 4 | - |
+|15|0x5555555555555555|0x5555555555555555| - |
+|16|0xAAAAAAAAAAAAAAAA|0xAAAAAAAAAAAAAAAA|39 collover2_20d p = 4.87e-04 SUSPICIOUS|
+|17|0xFFFFFFFFFFFFFFFF|0xFFFFFFFFFFFFFFFF| - |
+
 ## Collision Count
 Ten independent collision-counting runs were performed using different initial seeds. Exact collision counts were measured using **ColFinder**, an open-source tool developed specifically for large-scale PRNG collision analysis.
 
