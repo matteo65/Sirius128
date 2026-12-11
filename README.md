@@ -50,7 +50,7 @@ uint64_t sirius128(sirius128_state_t *state)
 ## TestU01 v.1.2.3 BigCrush
 Number of session tests: **100**  
 Number of BigCrush runs: **300**  
-Nomber of TestU01 statistics: **48000**  
+Number of TestU01 statistics: **48000**  
 Number of failures: **0**  
 Number of anomalies: **93**  
 Number of anomalies expected: **96.0**  
