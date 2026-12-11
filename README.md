@@ -55,7 +55,7 @@ Number of failures: **0**
 Number of anomalies: **93**  
 Number of anomalies expected: **96.0**  
 
-**Report document:** [TestU01 - BigCrush Report](https://github.com/matteo65/Sirius128/tree/main/BIGCRUSH_REPORT.md)
+**Report document:** [TestU01 - BigCrush Report](https://github.com/matteo65/Sirius128/tree/main/BIGCRUSH_REPORT.md)  
 **Report directory:** [testu01_bigcrush/](https://github.com/matteo65/Sirius128/tree/main/testu01_bigcrush)
 
 |Runs|high32|mid32|low32|**Total**|
