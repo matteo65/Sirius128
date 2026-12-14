@@ -64,7 +64,7 @@ Number of anomalies expected: **96.0**
 |Without anomalies|70|79|68|**217**|
 |**Total**|**100**|**100**|**100**|**300**|
 
-### Interval p-value distribution
+### Interval p-value distribution of anomalies
 |p-value Interval|Found|**Expected**|
 |----------------|-----|--------|
 |[1.0e-4, 1.0e-3)|81|**86.4**|
