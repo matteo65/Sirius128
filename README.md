@@ -47,6 +47,28 @@ uint64_t sirius128(sirius128_state_t *state)
 |16|0xAAAAAAAAAAAAAAAA|0xAAAAAAAAAAAAAAAA|39 collover2_20d p = 4.87e-04 SUSPICIOUS|
 |17|0xFFFFFFFFFFFFFFFF|0xFFFFFFFFFFFFFFFF| - |
 
+## PractRand 0.96 - Deep Campaign
+
+RNG_test from **1 GB** to **64 TB**  
+**Report directory:** [test_practrand/](https://github.com/matteo65/Sirius128/tree/main/test_practrand)
+
+| #|  Seed x     |   Seed y      | Anomalies |
+|--|-------------|---------------|-----------|
+|01|3538176042421020708 | 16810381108044489294 | 64 TB:[Low1/64]Gap-16:B R = +4.6 p = 8.4e-4 unusual|
+|02|             |               |             |
+|03|15680876533593412911 | 264882422389614499  | - |
+|04|2161280584882166237  | 840726351704749374  | 64 GB:[Low4/64]BCFN(2+0,13-0U) R = +8.1 p = 7.1e-4 unusual|
+|05|18075193141033892273 | 6607668349958538752 | - |
+|06|6379616663941689397  | 17195488542241928280| 8 TB:[Low1/64]DC6-9x1Bytes-1 R = -5.1 p = 1 - 3.2e-3 unusual|
+|07|9445568955482347021  | 16008252483404804858| - |
+|08|12460192828353225704 | 22738006849783645   | 1 GB:BCFN(2+2,13-1U) R = +8.2 p = 7.0e-4 unusual<br>8 GB:[Low1/64]BCFN(2+2,13-3U) R = -8.3 p = 1 - 9.5e-5 unusual|
+|09|             |               |             |
+|10|             |               |             |
+|11|0            | 0             | 64 TB:[Low4/64]DC6-9x1Bytes-1 R = -5.1 p = 1 - 3.3e-3 unusual|
+|12|1            | 1             |             |
+|13|             |               |             |
+|14|4            | 4             | 32 GB:[Low4/64]mod3n(5):(3,9-1) R = +7.9 p = 1.2e-4 unusual|
+
 ## TestU01 v.1.2.3 BigCrush
 Number of session tests: **100**  
 Number of BigCrush runs: **300**  
