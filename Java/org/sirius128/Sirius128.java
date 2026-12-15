@@ -8,6 +8,8 @@ package org.sirius128;
  * SPDX-License-Identifier: Apache-2.0
  * 
  * Minimalist implementation
+ *
+ * Reference: https://github.com/matteo65/Sirius128
  * 
  */
 
