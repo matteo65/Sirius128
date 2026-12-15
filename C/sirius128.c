@@ -9,6 +9,7 @@
  * 
  * Minimalist implementation
  *
+ * Reference: https://github.com/matteo65/Sirius128
  */
 
 #include "sirius128.h"
