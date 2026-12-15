@@ -9,6 +9,8 @@
  * 
  * Minimalist implementation
  *
+ * Reference: https://github.com/matteo65/Sirius128
+ *
  */
 
 #ifndef SIRIUS128_H
