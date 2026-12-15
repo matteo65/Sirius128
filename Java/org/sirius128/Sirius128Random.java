@@ -15,6 +15,8 @@ import java.util.random.RandomGenerator;
  * Implements RandomGenerator and Serializable.
  *
  * Requires Java 17 or later.
+ *
+ * Reference: https://github.com/matteo65/Sirius128
  */
 public final class Sirius128Random implements RandomGenerator, Serializable {
 
