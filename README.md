@@ -47,6 +47,136 @@ uint64_t sirius128(sirius128_state_t *state)
 |16|0xAAAAAAAAAAAAAAAA|0xAAAAAAAAAAAAAAAA|39 collover2_20d p = 4.87e-04 SUSPICIOUS|
 |17|0xFFFFFFFFFFFFFFFF|0xFFFFFFFFFFFFFFFF| - |
 
+## Test PractRand 0.96 - 32-low-bit Broad Campaign
+
+**Report file:** [practrand_test_32_low.txt](https://github.com/matteo65/Sirius128/tree/main/test_practrand/practrand_test_32_low.txt)
+
+Total PractRand reports: **200**  
+Reports without anomalies: **87**  
+Reports with anomalies: **113**  
+Total Test Stages: **2200**  
+Total Tests: **498800**  
+
+### Anomaly for Test Stage
+|Test Stage|Unusual|Mildly Suspicious|Suspicious|Very Suspicious|FAIL|**Total**|
+|----------|-------|-----------------|----------|---------------|----|---------|
+|1 GB|16|0|0|0|0|**16**|
+|2 GB|18|1|0|0|0|**19**|
+|4 GB|16|1|0|0|0|**17**|
+|8 GB|11|1|0|0|0|**12**|
+|16 GB|12|1|0|0|0|**13**|
+|32 GB|16|0|0|0|0|**16**|
+|64 GB|23|2|0|0|0|**25**|
+|128 GB|14|0|0|0|0|**14**|
+|256 GB|18|0|0|0|0|**18**|
+|512 GB|14|0|0|0|0|**14**|
+|1 TB|15|0|0|0|0|**15**|
+|**Total**|**173**|**6**|**0**|**0**|**0**|**179**|
+
+## Test PractRand 0.96 - 32-middle-bit Broad Campaign
+
+**Report file:** [practrand_test_32_mid.txt](https://github.com/matteo65/Sirius128/tree/main/test_practrand/practrand_test_32_mid.txt)
+
+Total PractRand reports: **200**  
+Reports without anomalies: **88**  
+Reports with anomalies: **112**  
+Total Test Stages: **2200**  
+Total Tests: **498800**  
+
+### Anomaly for Test Stage
+|Test Stage|Unusual|Mildly Suspicious|Suspicious|Very Suspicious|FAIL|**Total**|
+|----------|-------|-----------------|----------|---------------|----|---------|
+|1 GB|21|1|0|0|0|**22**|
+|2 GB|19|1|0|0|0|**20**|
+|4 GB|15|0|0|0|0|**15**|
+|8 GB|23|1|0|0|0|**24**|
+|16 GB|14|0|0|0|0|**14**|
+|32 GB|11|0|0|0|0|**11**|
+|64 GB|19|0|0|0|0|**19**|
+|128 GB|10|0|0|0|0|**10**|
+|256 GB|19|1|0|0|0|**20**|
+|512 GB|9|0|0|0|0|**9**|
+|1 TB|12|0|0|0|0|**12**|
+|**Total**|**172**|**4**|**0**|**0**|**0**|**176**|
+
+## Test PractRand 0.96 - 32-high-bit Broad Campaign
+
+**Report file:** [practrand_test_32_high.txt](https://github.com/matteo65/Sirius128/tree/main/test_practrand/practrand_test_32_high.txt)
+
+Total PractRand reports: **200**  
+Reports without anomalies: **89**  
+Reports with anomalies: **111**  
+Total Test Stages: **2200**  
+Total Tests: **498800** 
+
+### Anomaly for Test Stage
+|Test Stage|Unusual|Mildly Suspicious|Suspicious|Very Suspicious|FAIL|**Total**|
+|----------|-------|-----------------|----------|---------------|----|---------|
+|1 GB|18|1|0|0|0|**19**|
+|2 GB|12|1|0|0|0|**13**|
+|4 GB|16|1|0|0|0|**17**|
+|8 GB|12|1|0|0|0|**13**|
+|16 GB|10|0|0|0|0|**10**|
+|32 GB|18|0|0|0|0|**18**|
+|64 GB|13|3|0|0|0|**16**|
+|128 GB|17|0|0|0|0|**17**|
+|256 GB|12|0|0|0|0|**12**|
+|512 GB|10|1|0|0|0|**11**|
+|1 TB|12|3|0|0|0|**15**|
+|**Total**|**150**|**11**|**0**|**0**|**0**|**161**|
+
+## Test PractRand 0.96 - 64-bit Broad Campaign
+
+**Report file:** [practrand_test_64.txt](https://github.com/matteo65/Sirius128/tree/main/test_practrand/practrand_test_64.txt)
+
+Total PractRand reports: **200**  
+Reports without anomalies: **91**  
+Reports with anomalies: **109**  
+Total Test Stages: **2200**  
+Total Tests: **646200** 
+### Anomaly for Test Stage
+
+|Test Stage|Unusual|Mildly Suspicious|Suspicious|Very Suspicious|FAIL|**Total**|
+|----------|-------|-----------------|----------|---------------|----|---------|
+|1 GB|13|0|0|0|0|**13**|
+|2 GB|18|0|0|0|0|**18**|
+|4 GB|10|1|0|0|0|**11**|
+|8 GB|12|0|0|0|0|**12**|
+|16 GB|14|1|0|0|0|**15**|
+|32 GB|12|1|0|0|0|**13**|
+|64 GB|15|1|0|0|0|**16**|
+|128 GB|14|1|0|0|0|**15**|
+|256 GB|21|3|0|0|0|**24**|
+|512 GB|15|2|0|0|0|**17**|
+|1 TB|13|0|0|0|0|**13**|
+|**Total**|**157**|**10**|**0**|**0**|**0**|**167**|
+
+## Test PractRand 0.96 - 64-bit reverse Broad Campaign
+
+**Report file:** [practrand_test_64_reverse.txt](https://github.com/matteo65/Sirius128/tree/main/test_practrand/practrand_test_64_reverse.txt)  
+
+Total PractRand reports: **200**  
+Reports without anomalies: **82**  
+Reports with anomalies: **118**  
+Total Test Stages: **2200**  
+Total Tests: **646200**  
+
+### Anomaly for Test Stage
+|Test Stage|Unusual|Mildly Suspicious|Suspicious|Very Suspicious|FAIL|**Total**|
+|----------|-------|-----------------|----------|---------------|----|---------|
+|1 GB|23|0|0|0|0|**23**|
+|2 GB|7|0|1|0|0|**8**|
+|4 GB|13|1|0|0|0|**14**|
+|8 GB|16|1|0|0|0|**17**|
+|16 GB|22|0|0|0|0|**22**|
+|32 GB|15|0|0|0|0|**15**|
+|64 GB|16|0|0|0|0|**16**|
+|128 GB|18|0|0|0|0|**18**|
+|256 GB|10|1|0|0|0|**11**|
+|512 GB|17|1|0|0|0|**18**|
+|1 TB|15|1|0|0|0|**16**|
+|**Total**|**172**|**5**|**1**|**0**|**0**|**178**|
+
 ## PractRand 0.96 - Deep Campaign
 
 RNG_test from **1 GB** to **64 TB**  
