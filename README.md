@@ -49,6 +49,7 @@ uint64_t sirius128(sirius128_state_t *state)
 
 ## Test PractRand 0.96 - 32-low-bit Broad Campaign
 
+**Report Document:** [PractRand_Test_32_low_Report](https://github.com/matteo65/Sirius128/blob/main/docs/PractRand_Test_32_low_Report.md)  
 **Report file:** [practrand_test_32_low.txt](https://github.com/matteo65/Sirius128/tree/main/test_practrand/practrand_test_32_low.txt)
 
 Total PractRand reports: **200**  
@@ -75,7 +76,8 @@ Total Tests: **498800**
 
 ## Test PractRand 0.96 - 32-middle-bit Broad Campaign
 
-**Report file:** [practrand_test_32_mid.txt](https://github.com/matteo65/Sirius128/tree/main/test_practrand/practrand_test_32_mid.txt)
+**Report Document:** [PractRand_Test_32_mid_Report](https://github.com/matteo65/Sirius128/blob/main/docs/PractRand_Test_32_mid_Report.md)  
+**Report file:** [practrand_test_32_mid.txt](https://github.com/matteo65/Sirius128/tree/main/test_practrand/practrand_test_32_mid.txt)  
 
 Total PractRand reports: **200**  
 Reports without anomalies: **88**  
@@ -101,6 +103,7 @@ Total Tests: **498800**
 
 ## Test PractRand 0.96 - 32-high-bit Broad Campaign
 
+**Report Document:** [PractRand_Test_32_high_Report](https://github.com/matteo65/Sirius128/blob/main/docs/PractRand_Test_32_high_Report.md)  
 **Report file:** [practrand_test_32_high.txt](https://github.com/matteo65/Sirius128/tree/main/test_practrand/practrand_test_32_high.txt)
 
 Total PractRand reports: **200**  
@@ -127,6 +130,7 @@ Total Tests: **498800**
 
 ## Test PractRand 0.96 - 64-bit Broad Campaign
 
+**Report Document:** [PractRand_Test_64_Report](https://github.com/matteo65/Sirius128/blob/main/docs/PractRand_Test_64_Report.md)  
 **Report file:** [practrand_test_64.txt](https://github.com/matteo65/Sirius128/tree/main/test_practrand/practrand_test_64.txt)
 
 Total PractRand reports: **200**  
@@ -153,6 +157,7 @@ Total Tests: **646200**
 
 ## Test PractRand 0.96 - 64-bit reverse Broad Campaign
 
+**Report Document:** [PractRand_Test_64_Reverse_Report](https://github.com/matteo65/Sirius128/blob/main/docs/PractRand_Test_64_Reverse_Report.md)  
 **Report file:** [practrand_test_64_reverse.txt](https://github.com/matteo65/Sirius128/tree/main/test_practrand/practrand_test_64_reverse.txt)  
 
 Total PractRand reports: **200**  
