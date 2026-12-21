@@ -203,6 +203,9 @@ RNG_test from **1 GB** to **64 TB**
 |12|1            | 1             |             |
 |13|             |               |             |
 |14|4            | 4             | 32 GB:[Low4/64]mod3n(5):(3,9-1) R = +7.9 p = 1.2e-4 unusual|
+|16|0x5555555555555555|0x5555555555555555| - |
+|16|             |               |           |
+|17|             |               |           |
 
 ## TestU01 v.1.2.3 BigCrush
 Number of session tests: **100**  
