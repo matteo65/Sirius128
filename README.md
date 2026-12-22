@@ -201,7 +201,7 @@ RNG_test from **1 GB** to **64 TB**
 |10|7753376714467436527 |3746000849536450708| 2 TB:DC6-9x1Bytes-1 R = -5.6 p = 1 - 1.6e-3 unusual|
 |11|0            | 0             | 64 TB:[Low4/64]DC6-9x1Bytes-1 R = -5.1 p = 1 - 3.3e-3 unusual|
 |12|1            | 1             | - |
-|13|             |               |             |
+|13|2            | 2             | 256 GB: [Low1/64]Gap-16:B R = +4.9 p = 3.8e-4 unusual<br>4 TB:[Low1/64]DC6-9x1Bytes-1 R = +5.3 p = 2.4e-3 unusual|
 |14|4            | 4             | 32 GB:[Low4/64]mod3n(5):(3,9-1) R = +7.9 p = 1.2e-4 unusual|
 |15|0x5555555555555555|0x5555555555555555| - |
 |16|0xAAAAAAAAAAAAAAAA|0xAAAAAAAAAAAAAAAA| 1 TB:BCFN(2+1,13-0U) R = -7.7 p = 1 - 5.7e-4 unusual|
