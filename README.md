@@ -52,7 +52,7 @@ uint64_t sirius128(sirius128_state_t *state)
 **Report Document:** [PractRand_Test_32_low_Report](https://github.com/matteo65/Sirius128/blob/main/docs/PractRand_Test_32_low_Report.md)  
 **Report file:** [practrand_test_32_low.txt](https://github.com/matteo65/Sirius128/tree/main/test_practrand/practrand_test_32_low.txt)
 
-Total PractRand reports: **200**  
+Total PractRand reports: **200** (random seeds)  
 Reports without anomalies: **87**  
 Reports with anomalies: **113**  
 Total Test Stages: **2200**  
@@ -79,7 +79,7 @@ Total Tests: **498800**
 **Report Document:** [PractRand_Test_32_mid_Report](https://github.com/matteo65/Sirius128/blob/main/docs/PractRand_Test_32_mid_Report.md)  
 **Report file:** [practrand_test_32_mid.txt](https://github.com/matteo65/Sirius128/tree/main/test_practrand/practrand_test_32_mid.txt)  
 
-Total PractRand reports: **200**  
+Total PractRand reports: **200** (random seeds)  
 Reports without anomalies: **88**  
 Reports with anomalies: **112**  
 Total Test Stages: **2200**  
@@ -106,7 +106,7 @@ Total Tests: **498800**
 **Report Document:** [PractRand_Test_32_high_Report](https://github.com/matteo65/Sirius128/blob/main/docs/PractRand_Test_32_high_Report.md)  
 **Report file:** [practrand_test_32_high.txt](https://github.com/matteo65/Sirius128/tree/main/test_practrand/practrand_test_32_high.txt)
 
-Total PractRand reports: **200**  
+Total PractRand reports: **200** (random seeds)  
 Reports without anomalies: **89**  
 Reports with anomalies: **111**  
 Total Test Stages: **2200**  
@@ -133,7 +133,7 @@ Total Tests: **498800**
 **Report Document:** [PractRand_Test_64_Report](https://github.com/matteo65/Sirius128/blob/main/docs/PractRand_Test_64_Report.md)  
 **Report file:** [practrand_test_64.txt](https://github.com/matteo65/Sirius128/tree/main/test_practrand/practrand_test_64.txt)
 
-Total PractRand reports: **200**  
+Total PractRand reports: **200** (random seeds)  
 Reports without anomalies: **91**  
 Reports with anomalies: **109**  
 Total Test Stages: **2200**  
@@ -160,7 +160,7 @@ Total Tests: **646200**
 **Report Document:** [PractRand_Test_64_Reverse_Report](https://github.com/matteo65/Sirius128/blob/main/docs/PractRand_Test_64_Reverse_Report.md)  
 **Report file:** [practrand_test_64_reverse.txt](https://github.com/matteo65/Sirius128/tree/main/test_practrand/practrand_test_64_reverse.txt)  
 
-Total PractRand reports: **200**  
+Total PractRand reports: **200** (random seeds)  
 Reports without anomalies: **82**  
 Reports with anomalies: **118**  
 Total Test Stages: **2200**  
@@ -208,7 +208,7 @@ RNG_test from **1 GB** to **64 TB**
 |17|             |               |           |
 
 ## TestU01 v.1.2.3 BigCrush
-Number of session tests: **100**  
+Number of session tests: **100** (random seeds)  
 Number of BigCrush runs: **300**  
 Number of TestU01 statistics: **48000**  
 Number of failures: **0**  
