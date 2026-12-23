@@ -1,7 +1,7 @@
 ## TestU01 BigCrush Report
 PRNG: **Sirius128**  
 
-Number of session tests: **100**  
+Number of session tests: **100** (random seeds)  
 Number of big_crush runs: **300**  
 Number of TestU01 statistics: **48000**  
 Number of failures: **0**  
