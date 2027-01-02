@@ -207,6 +207,15 @@ RNG_test from **1 GB** to **64 TB**
 |16|0xAAAAAAAAAAAAAAAA|0xAAAAAAAAAAAAAAAA| 1 TB:BCFN(2+1,13-0U) R = -7.7 p = 1 - 5.7e-4 unusual|
 |17|0xFFFFFFFFFFFFFFFF|0xFFFFFFFFFFFFFFFF| 8 TB: DC6-9x1Bytes-1 R = +5.1 p = 3.0e-3 unusual|
 
+RNG_test from **1 GB** to **64 TB** reverse bit  
+
+| #|  Seed x     |   Seed y      | Anomalies |
+|--|-------------|---------------|-----------|
+|01|0x123456789ABCDEF|0xFEDCBA987654321| - |
+|02|3833126293575319057|16871541774528889725| 8 GB: DC6-9x1Bytes-1 R = +6.1 p = 1.3e-3 unusual|
+|03|  |  |  | 
+|04|11885252555542735321|9842530098149592254| 128 GB:DC6-9x1Bytes-1 R = +5.1 p = 3.3e-3 unusual|
+
 ## TestU01 v.1.2.3 BigCrush
 Number of session tests: **100** (random seeds)  
 Number of BigCrush runs: **300**  
